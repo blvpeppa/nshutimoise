@@ -102,7 +102,7 @@ function App() {
               Hi, I'm Nshuti Moise
             </h1>
             <h2 className="text-2xl md:text-3xl font-light text-gray-600 mb-8">
-              CEO & Founder of <a href="https://sycomindustry-ten.vercel.app" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Sycom industry</a><br />
+              CEO & Founder of <a href="https://sycomindustry.site" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Sycom industry</a><br />
               Software Developer 
             </h2>
             <p className="text-xl text-gray-500 mb-12 max-w-2xl mx-auto md:mx-0">
